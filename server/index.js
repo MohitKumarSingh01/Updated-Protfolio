@@ -19,7 +19,6 @@ const profile = {
   twelfth: '75.4%',
   summary: 'E-commerce and Quick Commerce Account Manager with hands-on experience managing brand accounts across marketplaces including Swiggy Instamart, Blinkit, Zepto, Amazon, Meesho and Flipkart. Experienced in marketplace operations, catalog management, inventory planning, PO coordination, advertising campaigns, pricing, discount optimization and sales analysis. Combines business execution with a Computer Science & Engineering foundation and a data-driven approach.',
   links: {
-    linkedin: 'https://www.linkedin.com/in/mohit-kumar-singh-1b6498270/',
     github: 'https://github.com/MohitKumarSingh01',
     email: 'mailto:mohitkumarsingh7050@gmail.com'
   }

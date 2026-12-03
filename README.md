@@ -32,7 +32,7 @@ The Express server serves the Vite build in production. Set `PORT` if your hosti
 Edit `server/index.js` to update the profile, skills, work history, projects and certifications.
 
 ### Before publishing
-1. Verify the LinkedIn URL and GitHub username.
+1. Verify the contact details before publishing.
 2. Replace generic project links with the exact repositories and live demos. The Growth Basket links are included from the supplied profile details.
 3. Confirm the Orbitor role dates/details and all skill levels before publishing.
 4. Add credential verification URLs where available.

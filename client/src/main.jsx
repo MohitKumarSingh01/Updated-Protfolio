@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { ArrowRight, ArrowUpRight, BriefcaseBusiness, ChevronDown, ChevronUp, Code2, GraduationCap, Linkedin, Mail, MapPin, Menu, Phone, MessageCircle, Moon, Send, Sun, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BriefcaseBusiness, ChevronDown, ChevronUp, Code2, GraduationCap, Mail, MapPin, Menu, Phone, MessageCircle, Moon, Send, Sun, X } from 'lucide-react';
 import './styles.css';
 import { profile, experience as allExperience, skillGroups, certifications, marketplaceExpertise, performanceMetrics, marketplacePlatforms } from './data.js';
 
@@ -105,7 +105,7 @@ function App() {
           <div className="btns">
             <button className="btn ghost" onClick={() => go('Experience')}>View experience <ArrowRight size={16} /></button>
           </div>
-          <div className="socials"><a href={profile.links.linkedin} target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a><a href={profile.links.email}><Mail size={16} /> Email</a></div>
+          <div className="socials"><a href={profile.links.email}><Mail size={16} /> Email</a></div>
         </div>
         <aside className="card profile">
           <div className="avatar">MK</div>
@@ -158,7 +158,7 @@ function App() {
 
       <section className={view === 'Contact' ? 'block contact card' : 'block contact card off'} id="contact">
         <div><div className="kicker">Contact</div><h2>Let’s <span className="grad">talk.</span></h2><p className="muted">Open to roles and conversations around e-commerce, quick commerce, performance marketing and technology-led growth.</p>
-          <div className="socials col"><a href={profile.links.email}><Mail size={16} /> {profile.email}</a><a href="tel:+917050189007"><Phone size={16} /> {profile.phone}</a><a href={profile.links.linkedin} target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a></div></div>
+          <div className="socials col"><a href={profile.links.email}><Mail size={16} /> {profile.email}</a><a href="tel:+917050189007"><Phone size={16} /> {profile.phone}</a></div></div>
         <form onSubmit={submit}>
           <input required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} placeholder="Your name" />
           <input required type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} placeholder="Email address" />

@@ -6,7 +6,6 @@ export const profile = {
   phone: '+91 7050189007',
   summary: 'Freelance E-commerce and Quick Commerce Account Manager, managing end-to-end marketplace operations and growth initiatives for multiple brand partners across Amazon, Flipkart, Myntra, Meesho, Swiggy Instamart, Blinkit and Zepto. Work spans account management for multiple brand partners, including brands operating at crore-scale sales; catalog and listing quality; A+ and enhanced brand content coordination; brand-store support; inventory and replenishment planning; purchase orders (POs); recommended/requisition orders (ROs); pricing and promotions; advertising campaign operations; performance reporting; issue resolution and cross-functional coordination. I combine marketplace execution with a Computer Science & Engineering foundation and a data-driven approach to improve visibility, availability, conversion and commercial performance. Brand revenue figures and campaign outcomes are not disclosed here unless explicitly approved for sharing.',
   links: {
-    linkedin: 'https://www.linkedin.com/in/mohit-kumar-singh-1b6498270/',
     email: 'mailto:mohitkumarsingh7050@gmail.com'
   }
 };
@@ -139,18 +138,18 @@ export const marketplacePlatforms = [
 ];
 
 export const certifications = [
-  ['Amazon Ads Foundations Certification', 'Amazon Ads Academy', 'Campaign planning, ad formats, audience targeting and measurement.', 'https://lnkd.in/p/dMg7rGGR'],
-  ['Sales & Marketing – Business Essentials Program', 'HighRadius · May 2025', 'Sales strategy, marketing fundamentals and client engagement.', 'https://lnkd.in/p/dTh2FdDi'],
-  ['Cybersecurity Attack and Defense Fundamentals', 'EC-Council via Coursera · Nov 2024', 'Cybersecurity fundamentals.', 'https://lnkd.in/p/dJa2FNsS'],
-  ['Internet of Things: Design Concepts and Use Cases', 'NPTEL/SWAYAM', 'IoT design concepts and use cases.', 'https://lnkd.in/p/dRNNJE3H'],
-  ['Cloud Computing', 'NPTEL / IIT Kharagpur', 'Cloud computing fundamentals.', 'https://lnkd.in/p/dp8em7xT'],
-  ['Introduction to Databases', 'Meta via Coursera', 'Database fundamentals.', 'https://lnkd.in/p/d3z_FEpd'],
-  ['TCS iON Career Edge – Young Professional', 'Tata Consultancy Services', 'Professional communication, workplace and career skills.', 'https://lnkd.in/p/d7w5SM98'],
-  ['Blockchain A-Z: A Deep Dive into Building Decentralized Applications', 'Chandigarh University', 'Blockchain and decentralized application concepts.', 'https://lnkd.in/p/dMgKciTP'],
-  ['Advanced Blockchain Development', 'Infosys Springboard / Chandigarh University', 'Advanced blockchain development concepts.', 'https://lnkd.in/p/dMgKciTP'],
-  ['Blockchain Technology using Ethereum and Polygon', 'Chandigarh University in collaboration with Metacrafters', 'Blockchain application development on Ethereum and Polygon.', 'https://lnkd.in/p/dPXiMRsC'],
-  ['Python 101 for Data Science', 'IBM Developer Skills Network / Cognitive Class', 'Python foundations for data science.', 'https://lnkd.in/p/dsfijuiJ'],
-  ['Java Full Stack Developer Specialization', 'Board Infinity / Coursera · June 2025', 'Java, frontend fundamentals and full-stack concepts.', 'https://lnkd.in/p/dmqcBp5j'],
+  ['Amazon Ads Foundations Certification', 'Amazon Ads Academy', 'Campaign planning, ad formats, audience targeting and measurement.'],
+  ['Sales & Marketing – Business Essentials Program', 'HighRadius · May 2025', 'Sales strategy, marketing fundamentals and client engagement.'],
+  ['Cybersecurity Attack and Defense Fundamentals', 'EC-Council via Coursera · Nov 2024', 'Cybersecurity fundamentals.'],
+  ['Internet of Things: Design Concepts and Use Cases', 'NPTEL/SWAYAM', 'IoT design concepts and use cases.'],
+  ['Cloud Computing', 'NPTEL / IIT Kharagpur', 'Cloud computing fundamentals.'],
+  ['Introduction to Databases', 'Meta via Coursera', 'Database fundamentals.'],
+  ['TCS iON Career Edge – Young Professional', 'Tata Consultancy Services', 'Professional communication, workplace and career skills.'],
+  ['Blockchain A-Z: A Deep Dive into Building Decentralized Applications', 'Chandigarh University', 'Blockchain and decentralized application concepts.'],
+  ['Advanced Blockchain Development', 'Infosys Springboard / Chandigarh University', 'Advanced blockchain development concepts.'],
+  ['Blockchain Technology using Ethereum and Polygon', 'Chandigarh University in collaboration with Metacrafters', 'Blockchain application development on Ethereum and Polygon.'],
+  ['Python 101 for Data Science', 'IBM Developer Skills Network / Cognitive Class', 'Python foundations for data science.'],
+  ['Java Full Stack Developer Specialization', 'Board Infinity / Coursera · June 2025', 'Java, frontend fundamentals and full-stack concepts.'],
   ['Technical Writing: Quick Start Guides', 'LinkedIn Learning', 'Technical writing and documentation.'],
   ['Business Analytics Foundations', 'LinkedIn Learning', 'Descriptive, exploratory and explanatory analytics.']
 ].map((c, i) => ({ id: `cert-${i}`, name: c[0], issuer: c[1], description: c[2], url: c[3] }));
